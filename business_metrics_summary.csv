@@ -1,0 +1,9 @@
+Metric,Value
+Imported records,1000.0
+Columns,17.0
+Missing values in source data,0.0
+Total sales (SUM total_sales),322966.75
+Total gross income / profit field,15379.37
+Average transaction sales,322.97
+Highest transaction sales,1042.65
+Lowest transaction sales,10.68
